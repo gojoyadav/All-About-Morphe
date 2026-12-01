@@ -8,17 +8,17 @@
   },
   "morphe-desktop": {
     "type": "release",
-    "tag": "v2.4.0",
-    "published_at": "2026-11-26T11:14:48Z",
-    "name": "v2.4.0",
-    "html_url": "https://github.com/MorpheApp/morphe-desktop/releases/tag/v2.4.0"
+    "tag": "v2.5.0",
+    "published_at": "2026-11-30T13:00:59Z",
+    "name": "v2.5.0",
+    "html_url": "https://github.com/MorpheApp/morphe-desktop/releases/tag/v2.5.0"
   },
   "morphe-manager": {
     "type": "release",
-    "tag": "v2.8.0",
-    "published_at": "2026-11-26T11:04:02Z",
-    "name": "v2.8.0",
-    "html_url": "https://github.com/MorpheApp/morphe-manager/releases/tag/v2.8.0"
+    "tag": "v2.9.0",
+    "published_at": "2026-11-30T12:42:36Z",
+    "name": "v2.9.0",
+    "html_url": "https://github.com/MorpheApp/morphe-manager/releases/tag/v2.9.0"
   },
   "morphe-patches-library": {
     "type": "release",
@@ -29,10 +29,10 @@
   },
   "morphe-patcher": {
     "type": "release",
-    "tag": "v2.6.0",
-    "published_at": "2026-11-26T08:37:36Z",
-    "name": "v2.6.0",
-    "html_url": "https://github.com/MorpheApp/morphe-patcher/releases/tag/v2.6.0"
+    "tag": "v2.7.0",
+    "published_at": "2026-11-30T11:38:46Z",
+    "name": "v2.7.0",
+    "html_url": "https://github.com/MorpheApp/morphe-patcher/releases/tag/v2.7.0"
   },
   "morphe-documentation": {
     "type": "commit",
@@ -57,10 +57,10 @@
   },
   "morphe-patches-template": {
     "type": "commit",
-    "sha": "e7d8e89",
-    "message": "chore: Merge branch `dev` to `main` (#100)",
-    "date": "2026-11-27T13:22:20Z",
-    "html_url": "https://github.com/MorpheApp/morphe-patches-template/commit/e7d8e8917f768cee8a7b82c8e74bba0cb5441329"
+    "sha": "4c7b79f",
+    "message": "chore: Update Patcher dependency",
+    "date": "2026-11-30T11:38:03Z",
+    "html_url": "https://github.com/MorpheApp/morphe-patches-template/commit/4c7b79f4889ad8ed5bd9bb8167f8ed2a37d1abd6"
   },
   "changelog": {
     "type": "commit",
