@@ -179,3 +179,6 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 - **morphe-manager**: New Release [v2.9.0](https://github.com/MorpheApp/morphe-manager/releases/tag/v2.9.0) (was `v2.8.0`)
 - **morphe-patcher**: New Release [v2.7.0](https://github.com/MorpheApp/morphe-patcher/releases/tag/v2.7.0) (was `v2.6.0`)
 - **morphe-patches-template**: New Commit [4c7b79f](https://github.com/MorpheApp/morphe-patches-template/commit/4c7b79f4889ad8ed5bd9bb8167f8ed2a37d1abd6) - chore: Update Patcher dependency
+
+### Upstream Sync Check — 2026-12-02 09:38:55 UTC
+- **morphe-patches-template**: New Commit [2ec9a26](https://github.com/MorpheApp/morphe-patches-template/commit/2ec9a267f653095ecc41b9058766f904ad86c51e) - chore: Merge branch `dev` to `main` (#104)

@@ -57,10 +57,10 @@
   },
   "morphe-patches-template": {
     "type": "commit",
-    "sha": "4c7b79f",
-    "message": "chore: Update Patcher dependency",
-    "date": "2026-11-30T11:38:03Z",
-    "html_url": "https://github.com/MorpheApp/morphe-patches-template/commit/4c7b79f4889ad8ed5bd9bb8167f8ed2a37d1abd6"
+    "sha": "2ec9a26",
+    "message": "chore: Merge branch `dev` to `main` (#104)",
+    "date": "2026-12-01T18:56:58Z",
+    "html_url": "https://github.com/MorpheApp/morphe-patches-template/commit/2ec9a267f653095ecc41b9058766f904ad86c51e"
   },
   "changelog": {
     "type": "commit",
