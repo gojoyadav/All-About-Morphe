@@ -182,3 +182,11 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 
 ### Upstream Sync Check — 2026-12-02 09:38:55 UTC
 - **morphe-patches-template**: New Commit [2ec9a26](https://github.com/MorpheApp/morphe-patches-template/commit/2ec9a267f653095ecc41b9058766f904ad86c51e) - chore: Merge branch `dev` to `main` (#104)
+
+### Upstream Sync Check — 2026-12-03 14:01:01 UTC
+- **morphe-desktop**: New Release [v2.6.3](https://github.com/MorpheApp/morphe-desktop/releases/tag/v2.6.3) (was `v2.5.0`)
+- **morphe-manager**: New Release [v2.10.2](https://github.com/MorpheApp/morphe-manager/releases/tag/v2.10.2) (was `v2.9.0`)
+- **morphe-patches-library**: New Release [v2.3.3](https://github.com/MorpheApp/morphe-patches-library/releases/tag/v2.3.3) (was `v2.3.1`)
+- **morphe-patcher**: New Release [v2.8.2](https://github.com/MorpheApp/morphe-patcher/releases/tag/v2.8.2) (was `v2.7.0`)
+- **morphe-patches-template**: New Commit [2919ea2](https://github.com/MorpheApp/morphe-patches-template/commit/2919ea2ad74b302baebc61fe8077a34f65c59a6f) - chore: Update Patcher and smali dependency
+- **smali**: New Commit [a68ae12](https://github.com/MorpheApp/smali/commit/a68ae1212f05b36b47c7dd6c2deac2afe55a0958) - fix: Decode array payloads of element width 0 instead of copying them (#1)
