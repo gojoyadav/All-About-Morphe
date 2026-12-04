@@ -57,10 +57,10 @@
   },
   "morphe-patches-template": {
     "type": "commit",
-    "sha": "c4a96be",
+    "sha": "4373175",
     "message": "chore: Fix incorrect package name for extension class",
-    "date": "2026-12-04T10:58:39Z",
-    "html_url": "https://github.com/MorpheApp/morphe-patches-template/commit/c4a96be67a8e50f776b8550c4ec3f53f300e2feb"
+    "date": "2026-12-04T13:40:50Z",
+    "html_url": "https://github.com/MorpheApp/morphe-patches-template/commit/4373175558b018152dc68025bfde0f9fa3f63da5"
   },
   "changelog": {
     "type": "commit",

@@ -195,3 +195,6 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 - **morphe-patches**: New Release [v2.5.0](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0) (was `v2.4.0`)
 - **morphe-website**: New Commit [f5695bd](https://github.com/MorpheApp/morphe-website/commit/f5695bdf0eb06329463e2e8ed9443de1810c12c3) - chore(deps-dev): Bump minimatch from 11.0.7 to 11.0.10 (#260)
 - **morphe-patches-template**: New Commit [c4a96be](https://github.com/MorpheApp/morphe-patches-template/commit/c4a96be67a8e50f776b8550c4ec3f53f300e2feb) - chore: Fix incorrect package name for extension class
+
+### Upstream Sync Check — 2026-12-04 19:59:54 UTC
+- **morphe-patches-template**: New Commit [4373175](https://github.com/MorpheApp/morphe-patches-template/commit/4373175558b018152dc68025bfde0f9fa3f63da5) - chore: Fix incorrect package name for extension class
