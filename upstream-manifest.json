@@ -1,10 +1,10 @@
 {
   "morphe-patches": {
     "type": "release",
-    "tag": "v2.4.0",
-    "published_at": "2026-11-26T08:15:22Z",
-    "name": "v2.4.0",
-    "html_url": "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.4.0"
+    "tag": "v2.5.0",
+    "published_at": "2026-12-04T08:52:51Z",
+    "name": "v2.5.0",
+    "html_url": "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0"
   },
   "morphe-desktop": {
     "type": "release",
@@ -43,10 +43,10 @@
   },
   "morphe-website": {
     "type": "commit",
-    "sha": "2b16b71",
-    "message": "chore(deps-dev): Bump terser from 5.51.2 to 5.51.4 (#258)",
-    "date": "2026-11-28T07:43:53Z",
-    "html_url": "https://github.com/MorpheApp/morphe-website/commit/2b16b71865de1233a72afc712631673202264c40"
+    "sha": "f5695bd",
+    "message": "chore(deps-dev): Bump minimatch from 11.0.7 to 11.0.10 (#260)",
+    "date": "2026-12-04T07:55:54Z",
+    "html_url": "https://github.com/MorpheApp/morphe-website/commit/f5695bdf0eb06329463e2e8ed9443de1810c12c3"
   },
   "morphe-patches-gradle-plugin": {
     "type": "commit",
@@ -57,10 +57,10 @@
   },
   "morphe-patches-template": {
     "type": "commit",
-    "sha": "2919ea2",
-    "message": "chore: Update Patcher and smali dependency",
-    "date": "2026-12-03T08:56:36Z",
-    "html_url": "https://github.com/MorpheApp/morphe-patches-template/commit/2919ea2ad74b302baebc61fe8077a34f65c59a6f"
+    "sha": "c4a96be",
+    "message": "chore: Fix incorrect package name for extension class",
+    "date": "2026-12-04T10:58:39Z",
+    "html_url": "https://github.com/MorpheApp/morphe-patches-template/commit/c4a96be67a8e50f776b8550c4ec3f53f300e2feb"
   },
   "changelog": {
     "type": "commit",

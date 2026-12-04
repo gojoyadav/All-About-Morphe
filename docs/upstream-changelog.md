@@ -190,3 +190,8 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 - **morphe-patcher**: New Release [v2.8.2](https://github.com/MorpheApp/morphe-patcher/releases/tag/v2.8.2) (was `v2.7.0`)
 - **morphe-patches-template**: New Commit [2919ea2](https://github.com/MorpheApp/morphe-patches-template/commit/2919ea2ad74b302baebc61fe8077a34f65c59a6f) - chore: Update Patcher and smali dependency
 - **smali**: New Commit [a68ae12](https://github.com/MorpheApp/smali/commit/a68ae1212f05b36b47c7dd6c2deac2afe55a0958) - fix: Decode array payloads of element width 0 instead of copying them (#1)
+
+### Upstream Sync Check — 2026-12-04 11:52:24 UTC
+- **morphe-patches**: New Release [v2.5.0](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0) (was `v2.4.0`)
+- **morphe-website**: New Commit [f5695bd](https://github.com/MorpheApp/morphe-website/commit/f5695bdf0eb06329463e2e8ed9443de1810c12c3) - chore(deps-dev): Bump minimatch from 11.0.7 to 11.0.10 (#260)
+- **morphe-patches-template**: New Commit [c4a96be](https://github.com/MorpheApp/morphe-patches-template/commit/c4a96be67a8e50f776b8550c4ec3f53f300e2feb) - chore: Fix incorrect package name for extension class
