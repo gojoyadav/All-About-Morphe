@@ -71,10 +71,10 @@
   },
   "MicroG-RE": {
     "type": "release",
-    "tag": "7.4.0",
-    "published_at": "2026-11-25T18:09:06Z",
-    "name": "7.4.0",
-    "html_url": "https://github.com/MorpheApp/MicroG-RE/releases/tag/7.4.0"
+    "tag": "7.5.0",
+    "published_at": "2026-12-06T16:47:04Z",
+    "name": "7.5.0",
+    "html_url": "https://github.com/MorpheApp/MicroG-RE/releases/tag/7.5.0"
   },
   "ARSCLib": {
     "type": "commit",

@@ -202,3 +202,6 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 ### Upstream Sync Check — 2026-12-05 19:38:19 UTC
 - **morphe-website**: New Commit [29e9370](https://github.com/MorpheApp/morphe-website/commit/29e9370352d9e7792dc036c35aa24f63199bdfc0) - chore(deps-dev): Bump glob from 14.0.6 to 15.0.0 (#264)
 - **morphe-patches-gradle-plugin**: New Commit [e144d71](https://github.com/MorpheApp/morphe-patches-gradle-plugin/commit/e144d7119567c6de666dabd9de40ec4980a31aa8) - chore: Merge branch `dev` to `main` (#61)
+
+### Upstream Sync Check — 2026-12-06 19:36:12 UTC
+- **MicroG-RE**: New Release [7.5.0](https://github.com/MorpheApp/MicroG-RE/releases/tag/7.5.0) (was `7.4.0`)
