@@ -22,10 +22,10 @@
   },
   "morphe-patches-library": {
     "type": "release",
-    "tag": "v2.3.3",
-    "published_at": "2026-12-03T09:24:38Z",
-    "name": "v2.3.3",
-    "html_url": "https://github.com/MorpheApp/morphe-patches-library/releases/tag/v2.3.3"
+    "tag": "v2.4.0",
+    "published_at": "2026-12-09T19:52:39Z",
+    "name": "v2.4.0",
+    "html_url": "https://github.com/MorpheApp/morphe-patches-library/releases/tag/v2.4.0"
   },
   "morphe-patcher": {
     "type": "release",
@@ -36,10 +36,10 @@
   },
   "morphe-documentation": {
     "type": "commit",
-    "sha": "5333560",
-    "message": "chore: Update oldest versions",
-    "date": "2026-10-28T12:17:38Z",
-    "html_url": "https://github.com/MorpheApp/morphe-documentation/commit/533356050d990de5d681888ee79d376b0b6b02b1"
+    "sha": "b3bc424",
+    "message": "docs: The patches template no longer needs a GitHub token",
+    "date": "2026-12-09T18:44:33Z",
+    "html_url": "https://github.com/MorpheApp/morphe-documentation/commit/b3bc4241033027a605f2b7582f188b41aa7f6778"
   },
   "morphe-website": {
     "type": "commit",
@@ -50,17 +50,17 @@
   },
   "morphe-patches-gradle-plugin": {
     "type": "commit",
-    "sha": "e144d71",
-    "message": "chore: Merge branch `dev` to `main` (#61)",
-    "date": "2026-12-05T12:42:20Z",
-    "html_url": "https://github.com/MorpheApp/morphe-patches-gradle-plugin/commit/e144d7119567c6de666dabd9de40ec4980a31aa8"
+    "sha": "b5371bf",
+    "message": "chore: Release v2.3.0 [skip ci]",
+    "date": "2026-12-09T18:16:28Z",
+    "html_url": "https://github.com/MorpheApp/morphe-patches-gradle-plugin/commit/b5371bf51650a76c968d412f027bb38ffc679529"
   },
   "morphe-patches-template": {
     "type": "commit",
-    "sha": "4373175",
-    "message": "chore: Fix incorrect package name for extension class",
-    "date": "2026-12-04T13:40:50Z",
-    "html_url": "https://github.com/MorpheApp/morphe-patches-template/commit/4373175558b018152dc68025bfde0f9fa3f63da5"
+    "sha": "22cc048",
+    "message": "chore: Adjust patches-list.json comment",
+    "date": "2026-12-09T20:18:38Z",
+    "html_url": "https://github.com/MorpheApp/morphe-patches-template/commit/22cc0482916bd5785b68a10af3abc5a942f50860"
   },
   "changelog": {
     "type": "commit",
