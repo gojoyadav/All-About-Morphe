@@ -211,3 +211,7 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 - **morphe-documentation**: New Commit [b3bc424](https://github.com/MorpheApp/morphe-documentation/commit/b3bc4241033027a605f2b7582f188b41aa7f6778) - docs: The patches template no longer needs a GitHub token
 - **morphe-patches-gradle-plugin**: New Commit [b5371bf](https://github.com/MorpheApp/morphe-patches-gradle-plugin/commit/b5371bf51650a76c968d412f027bb38ffc679529) - chore: Release v2.3.0 [skip ci]
 - **morphe-patches-template**: New Commit [22cc048](https://github.com/MorpheApp/morphe-patches-template/commit/22cc0482916bd5785b68a10af3abc5a942f50860) - chore: Adjust patches-list.json comment
+
+### Upstream Sync Check — 2026-12-11 04:55:31 UTC
+- **morphe-website**: New Commit [1271b01](https://github.com/MorpheApp/morphe-website/commit/1271b01d7d5a34fc45bf5c5c2148eb4a2797ad2d) - chore: Update zh-TW translations (#268)
+- **MicroG-RE**: New Release [7.6.0](https://github.com/MorpheApp/MicroG-RE/releases/tag/7.6.0) (was `7.5.0`)
