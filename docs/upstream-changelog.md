@@ -215,3 +215,12 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 ### Upstream Sync Check — 2026-12-11 04:55:31 UTC
 - **morphe-website**: New Commit [1271b01](https://github.com/MorpheApp/morphe-website/commit/1271b01d7d5a34fc45bf5c5c2148eb4a2797ad2d) - chore: Update zh-TW translations (#268)
 - **MicroG-RE**: New Release [7.6.0](https://github.com/MorpheApp/MicroG-RE/releases/tag/7.6.0) (was `7.5.0`)
+
+### Upstream Sync Check — 2026-12-12 04:41:24 UTC
+- **morphe-desktop**: New Release [v2.7.0](https://github.com/MorpheApp/morphe-desktop/releases/tag/v2.7.0) (was `v2.6.3`)
+- **morphe-manager**: New Release [v2.11.0](https://github.com/MorpheApp/morphe-manager/releases/tag/v2.11.0) (was `v2.10.2`)
+- **morphe-patches-library**: New Release [v2.4.1](https://github.com/MorpheApp/morphe-patches-library/releases/tag/v2.4.1) (was `v2.4.0`)
+- **morphe-patcher**: New Release [v2.9.0](https://github.com/MorpheApp/morphe-patcher/releases/tag/v2.9.0) (was `v2.8.2`)
+- **morphe-patches-gradle-plugin**: New Commit [28e7dde](https://github.com/MorpheApp/morphe-patches-gradle-plugin/commit/28e7dde80ec20198e6d113ae1d6b0ec151739078) - chore: Update Gradle wrapper
+- **morphe-patches-template**: New Commit [c15f7fa](https://github.com/MorpheApp/morphe-patches-template/commit/c15f7faa7e0695c96fd2130f0daf8e3a0b6820ca) - chore: Back merge main to dev on every push to main
+- **MicroG-RE**: New Release [7.6.1](https://github.com/MorpheApp/MicroG-RE/releases/tag/7.6.1) (was `7.6.0`)
