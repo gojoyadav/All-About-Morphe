@@ -43,10 +43,10 @@
   },
   "morphe-website": {
     "type": "commit",
-    "sha": "1271b01",
-    "message": "chore: Update zh-TW translations (#268)",
-    "date": "2026-12-10T08:13:56Z",
-    "html_url": "https://github.com/MorpheApp/morphe-website/commit/1271b01d7d5a34fc45bf5c5c2148eb4a2797ad2d"
+    "sha": "90a5542",
+    "message": "chore(deps-dev): Bump marked from 18.4.0 to 18.4.1 (#269)",
+    "date": "2026-12-12T07:15:40Z",
+    "html_url": "https://github.com/MorpheApp/morphe-website/commit/90a55425de72a9ce5c1dee3d7f45ebe705684414"
   },
   "morphe-patches-gradle-plugin": {
     "type": "commit",

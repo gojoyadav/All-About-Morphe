@@ -224,3 +224,6 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 - **morphe-patches-gradle-plugin**: New Commit [28e7dde](https://github.com/MorpheApp/morphe-patches-gradle-plugin/commit/28e7dde80ec20198e6d113ae1d6b0ec151739078) - chore: Update Gradle wrapper
 - **morphe-patches-template**: New Commit [c15f7fa](https://github.com/MorpheApp/morphe-patches-template/commit/c15f7faa7e0695c96fd2130f0daf8e3a0b6820ca) - chore: Back merge main to dev on every push to main
 - **MicroG-RE**: New Release [7.6.1](https://github.com/MorpheApp/MicroG-RE/releases/tag/7.6.1) (was `7.6.0`)
+
+### Upstream Sync Check — 2026-12-13 03:26:42 UTC
+- **morphe-website**: New Commit [90a5542](https://github.com/MorpheApp/morphe-website/commit/90a55425de72a9ce5c1dee3d7f45ebe705684414) - chore(deps-dev): Bump marked from 18.4.0 to 18.4.1 (#269)
