@@ -227,3 +227,10 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 
 ### Upstream Sync Check — 2026-12-13 03:26:42 UTC
 - **morphe-website**: New Commit [90a5542](https://github.com/MorpheApp/morphe-website/commit/90a55425de72a9ce5c1dee3d7f45ebe705684414) - chore(deps-dev): Bump marked from 18.4.0 to 18.4.1 (#269)
+
+### Upstream Sync Check — 2026-12-15 09:02:11 UTC
+- **morphe-patches**: New Release [v2.6.0](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0) (was `v2.5.0`)
+- **morphe-patches-gradle-plugin**: New Commit [bd6d385](https://github.com/MorpheApp/morphe-patches-gradle-plugin/commit/bd6d385debf7d0f5870987483a9467dfdb5e176d) - chore: Release v2.3.1 [skip ci]
+- **morphe-patches-template**: New Commit [14c57f5](https://github.com/MorpheApp/morphe-patches-template/commit/14c57f5ed8013ca20bc8e39b0b5fd558a859331e) - chore: Update gradle plugin
+- **MicroG-RE**: New Release [7.6.2](https://github.com/MorpheApp/MicroG-RE/releases/tag/7.6.2) (was `7.6.1`)
+- **ARSCLib**: New Commit [07bc671](https://github.com/MorpheApp/ARSCLib/commit/07bc67108bf417ee768a0cb0ecc5eae3217d5dab) - chore: Compile the sources as UTF-8

@@ -1,10 +1,10 @@
 {
   "morphe-patches": {
     "type": "release",
-    "tag": "v2.5.0",
-    "published_at": "2026-12-04T08:52:51Z",
-    "name": "v2.5.0",
-    "html_url": "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0"
+    "tag": "v2.6.0",
+    "published_at": "2026-12-14T09:40:44Z",
+    "name": "v2.6.0",
+    "html_url": "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0"
   },
   "morphe-desktop": {
     "type": "release",
@@ -50,17 +50,17 @@
   },
   "morphe-patches-gradle-plugin": {
     "type": "commit",
-    "sha": "28e7dde",
-    "message": "chore: Update Gradle wrapper",
-    "date": "2026-12-11T11:37:00Z",
-    "html_url": "https://github.com/MorpheApp/morphe-patches-gradle-plugin/commit/28e7dde80ec20198e6d113ae1d6b0ec151739078"
+    "sha": "bd6d385",
+    "message": "chore: Release v2.3.1 [skip ci]",
+    "date": "2026-12-14T07:46:54Z",
+    "html_url": "https://github.com/MorpheApp/morphe-patches-gradle-plugin/commit/bd6d385debf7d0f5870987483a9467dfdb5e176d"
   },
   "morphe-patches-template": {
     "type": "commit",
-    "sha": "c15f7fa",
-    "message": "chore: Back merge main to dev on every push to main",
-    "date": "2026-12-11T14:22:13Z",
-    "html_url": "https://github.com/MorpheApp/morphe-patches-template/commit/c15f7faa7e0695c96fd2130f0daf8e3a0b6820ca"
+    "sha": "14c57f5",
+    "message": "chore: Update gradle plugin",
+    "date": "2026-12-14T07:46:23Z",
+    "html_url": "https://github.com/MorpheApp/morphe-patches-template/commit/14c57f5ed8013ca20bc8e39b0b5fd558a859331e"
   },
   "changelog": {
     "type": "commit",
@@ -71,17 +71,17 @@
   },
   "MicroG-RE": {
     "type": "release",
-    "tag": "7.6.1",
-    "published_at": "2026-12-11T08:51:05Z",
-    "name": "7.6.1",
-    "html_url": "https://github.com/MorpheApp/MicroG-RE/releases/tag/7.6.1"
+    "tag": "7.6.2",
+    "published_at": "2026-12-14T19:38:49Z",
+    "name": "7.6.2",
+    "html_url": "https://github.com/MorpheApp/MicroG-RE/releases/tag/7.6.2"
   },
   "ARSCLib": {
     "type": "commit",
-    "sha": "e016e76",
-    "message": "fix: Compare the sort of both sources when ordering input sources",
-    "date": "2026-11-27T14:51:32Z",
-    "html_url": "https://github.com/MorpheApp/ARSCLib/commit/e016e76dcce891872da34a595b7ea27b524c1c91"
+    "sha": "07bc671",
+    "message": "chore: Compile the sources as UTF-8",
+    "date": "2026-12-14T16:12:37Z",
+    "html_url": "https://github.com/MorpheApp/ARSCLib/commit/07bc67108bf417ee768a0cb0ecc5eae3217d5dab"
   },
   "smali": {
     "type": "commit",
