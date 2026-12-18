@@ -234,3 +234,6 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 - **morphe-patches-template**: New Commit [14c57f5](https://github.com/MorpheApp/morphe-patches-template/commit/14c57f5ed8013ca20bc8e39b0b5fd558a859331e) - chore: Update gradle plugin
 - **MicroG-RE**: New Release [7.6.2](https://github.com/MorpheApp/MicroG-RE/releases/tag/7.6.2) (was `7.6.1`)
 - **ARSCLib**: New Commit [07bc671](https://github.com/MorpheApp/ARSCLib/commit/07bc67108bf417ee768a0cb0ecc5eae3217d5dab) - chore: Compile the sources as UTF-8
+
+### Upstream Sync Check — 2026-12-18 17:00:32 UTC
+- **morphe-website**: New Commit [6ce10db](https://github.com/MorpheApp/morphe-website/commit/6ce10dbc2b8ec86ea102ccbadacc53bdb562ed23) - chore: Remove performance tracking

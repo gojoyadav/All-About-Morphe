@@ -43,10 +43,10 @@
   },
   "morphe-website": {
     "type": "commit",
-    "sha": "90a5542",
-    "message": "chore(deps-dev): Bump marked from 18.4.0 to 18.4.1 (#269)",
-    "date": "2026-12-12T07:15:40Z",
-    "html_url": "https://github.com/MorpheApp/morphe-website/commit/90a55425de72a9ce5c1dee3d7f45ebe705684414"
+    "sha": "6ce10db",
+    "message": "chore: Remove performance tracking",
+    "date": "2026-12-18T14:38:42Z",
+    "html_url": "https://github.com/MorpheApp/morphe-website/commit/6ce10dbc2b8ec86ea102ccbadacc53bdb562ed23"
   },
   "morphe-patches-gradle-plugin": {
     "type": "commit",
