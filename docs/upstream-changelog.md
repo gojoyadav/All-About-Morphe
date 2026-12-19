@@ -237,3 +237,6 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 
 ### Upstream Sync Check — 2026-12-18 17:00:32 UTC
 - **morphe-website**: New Commit [6ce10db](https://github.com/MorpheApp/morphe-website/commit/6ce10dbc2b8ec86ea102ccbadacc53bdb562ed23) - chore: Remove performance tracking
+
+### Upstream Sync Check — 2026-12-19 16:11:04 UTC
+- **morphe-website**: New Commit [300ede6](https://github.com/MorpheApp/morphe-website/commit/300ede6a062e00076229808c31ba373297c35671) - chore(deps-dev): Bump marked from 18.4.1 to 18.4.2 (#272)
