@@ -245,3 +245,6 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 - **morphe-desktop**: New Release [v2.8.0](https://github.com/MorpheApp/morphe-desktop/releases/tag/v2.8.0) (was `v2.7.0`)
 - **morphe-manager**: New Release [v2.12.0](https://github.com/MorpheApp/morphe-manager/releases/tag/v2.12.0) (was `v2.11.0`)
 - **morphe-patcher**: New Release [v2.9.1](https://github.com/MorpheApp/morphe-patcher/releases/tag/v2.9.1) (was `v2.9.0`)
+
+### Upstream Sync Check — 2026-12-22 18:26:20 UTC
+- **morphe-patches**: New Release [v2.7.0](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0) (was `v2.6.0`)
