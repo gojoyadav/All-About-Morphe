@@ -43,10 +43,10 @@
   },
   "morphe-website": {
     "type": "commit",
-    "sha": "300ede6",
-    "message": "chore(deps-dev): Bump marked from 18.4.1 to 18.4.2 (#272)",
-    "date": "2026-12-19T10:18:33Z",
-    "html_url": "https://github.com/MorpheApp/morphe-website/commit/300ede6a062e00076229808c31ba373297c35671"
+    "sha": "a3a16de",
+    "message": "chore(deps): Bump domutils and web-resource-inliner (#274)",
+    "date": "2026-12-23T07:56:43Z",
+    "html_url": "https://github.com/MorpheApp/morphe-website/commit/a3a16de8f46f87b7bd0b46177cfc1b0edad91caf"
   },
   "morphe-patches-gradle-plugin": {
     "type": "commit",
