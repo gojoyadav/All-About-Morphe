@@ -251,3 +251,7 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 
 ### Upstream Sync Check — 2026-12-23 18:20:53 UTC
 - **morphe-website**: New Commit [a3a16de](https://github.com/MorpheApp/morphe-website/commit/a3a16de8f46f87b7bd0b46177cfc1b0edad91caf) - chore(deps): Bump domutils and web-resource-inliner (#274)
+
+### Upstream Sync Check — 2026-12-25 18:00:14 UTC
+- **morphe-patches**: New Release [v2.8.0](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0) (was `v2.7.0`)
+- **MicroG-RE**: New Release [8.0.0](https://github.com/MorpheApp/MicroG-RE/releases/tag/8.0.0) (was `7.6.2`)
