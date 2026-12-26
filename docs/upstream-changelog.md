@@ -255,3 +255,6 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 ### Upstream Sync Check — 2026-12-25 18:00:14 UTC
 - **morphe-patches**: New Release [v2.8.0](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0) (was `v2.7.0`)
 - **MicroG-RE**: New Release [8.0.0](https://github.com/MorpheApp/MicroG-RE/releases/tag/8.0.0) (was `7.6.2`)
+
+### Upstream Sync Check — 2026-12-26 17:03:30 UTC
+- **morphe-website**: New Commit [e626d1a](https://github.com/MorpheApp/morphe-website/commit/e626d1af6be3ea83de689a79a363f62bf3f0c6e6) - chore(deps-dev): Bump marked from 18.4.2 to 18.4.4 (#276)
