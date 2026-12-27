@@ -8,17 +8,17 @@
   },
   "morphe-desktop": {
     "type": "release",
-    "tag": "v2.8.0",
-    "published_at": "2026-12-20T13:30:37Z",
-    "name": "v2.8.0",
-    "html_url": "https://github.com/MorpheApp/morphe-desktop/releases/tag/v2.8.0"
+    "tag": "v2.9.0",
+    "published_at": "2026-12-27T12:46:17Z",
+    "name": "v2.9.0",
+    "html_url": "https://github.com/MorpheApp/morphe-desktop/releases/tag/v2.9.0"
   },
   "morphe-manager": {
     "type": "release",
-    "tag": "v2.12.0",
-    "published_at": "2026-12-20T12:11:44Z",
-    "name": "v2.12.0",
-    "html_url": "https://github.com/MorpheApp/morphe-manager/releases/tag/v2.12.0"
+    "tag": "v2.13.0",
+    "published_at": "2026-12-27T12:44:37Z",
+    "name": "v2.13.0",
+    "html_url": "https://github.com/MorpheApp/morphe-manager/releases/tag/v2.13.0"
   },
   "morphe-patches-library": {
     "type": "release",
@@ -29,10 +29,10 @@
   },
   "morphe-patcher": {
     "type": "release",
-    "tag": "v2.9.1",
-    "published_at": "2026-12-20T11:38:00Z",
-    "name": "v2.9.1",
-    "html_url": "https://github.com/MorpheApp/morphe-patcher/releases/tag/v2.9.1"
+    "tag": "v2.9.2",
+    "published_at": "2026-12-27T12:34:37Z",
+    "name": "v2.9.2",
+    "html_url": "https://github.com/MorpheApp/morphe-patcher/releases/tag/v2.9.2"
   },
   "morphe-documentation": {
     "type": "commit",
@@ -57,10 +57,10 @@
   },
   "morphe-patches-template": {
     "type": "commit",
-    "sha": "14c57f5",
-    "message": "chore: Update gradle plugin",
-    "date": "2026-12-14T07:46:23Z",
-    "html_url": "https://github.com/MorpheApp/morphe-patches-template/commit/14c57f5ed8013ca20bc8e39b0b5fd558a859331e"
+    "sha": "e36d198",
+    "message": "chore: Update Patcher dependency",
+    "date": "2026-12-27T12:37:23Z",
+    "html_url": "https://github.com/MorpheApp/morphe-patches-template/commit/e36d198ed05e0307cee977fceae6975912406b44"
   },
   "changelog": {
     "type": "commit",

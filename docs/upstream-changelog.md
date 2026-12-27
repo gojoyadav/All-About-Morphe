@@ -258,3 +258,9 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 
 ### Upstream Sync Check — 2026-12-26 17:03:30 UTC
 - **morphe-website**: New Commit [e626d1a](https://github.com/MorpheApp/morphe-website/commit/e626d1af6be3ea83de689a79a363f62bf3f0c6e6) - chore(deps-dev): Bump marked from 18.4.2 to 18.4.4 (#276)
+
+### Upstream Sync Check — 2026-12-27 17:35:27 UTC
+- **morphe-desktop**: New Release [v2.9.0](https://github.com/MorpheApp/morphe-desktop/releases/tag/v2.9.0) (was `v2.8.0`)
+- **morphe-manager**: New Release [v2.13.0](https://github.com/MorpheApp/morphe-manager/releases/tag/v2.13.0) (was `v2.12.0`)
+- **morphe-patcher**: New Release [v2.9.2](https://github.com/MorpheApp/morphe-patcher/releases/tag/v2.9.2) (was `v2.9.1`)
+- **morphe-patches-template**: New Commit [e36d198](https://github.com/MorpheApp/morphe-patches-template/commit/e36d198ed05e0307cee977fceae6975912406b44) - chore: Update Patcher dependency
