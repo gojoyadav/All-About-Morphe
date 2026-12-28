@@ -43,10 +43,10 @@
   },
   "morphe-website": {
     "type": "commit",
-    "sha": "e626d1a",
-    "message": "chore(deps-dev): Bump marked from 18.4.2 to 18.4.4 (#276)",
-    "date": "2026-12-26T07:15:13Z",
-    "html_url": "https://github.com/MorpheApp/morphe-website/commit/e626d1af6be3ea83de689a79a363f62bf3f0c6e6"
+    "sha": "9f0037c",
+    "message": "chore: Merge branch `dev` to `main` (#277)",
+    "date": "2026-12-28T09:57:36Z",
+    "html_url": "https://github.com/MorpheApp/morphe-website/commit/9f0037c8d62f8cbd9589593029389ad062204a02"
   },
   "morphe-patches-gradle-plugin": {
     "type": "commit",
@@ -74,7 +74,7 @@
     "tag": "8.0.1",
     "published_at": "2026-12-27T18:17:02Z",
     "name": "8.0.1",
-    "html_url": "https://github.com/MorpheApp/MicroG-RE/releases/tag/8.0.1"
+    "html_url": "https://github.com/MorpheApp/morphe-microg/releases/tag/8.0.1"
   },
   "ARSCLib": {
     "type": "commit",
@@ -85,10 +85,10 @@
   },
   "smali": {
     "type": "commit",
-    "sha": "f02c0a5",
-    "message": "perf: Find members that are defined twice without building their descriptors",
-    "date": "2026-12-27T19:02:37Z",
-    "html_url": "https://github.com/MorpheApp/smali/commit/f02c0a5300515b037c82b5b291fcb5beb46bb51f"
+    "sha": "5ce1ed6",
+    "message": "chore: Merge google/smali main",
+    "date": "2026-12-28T07:29:10Z",
+    "html_url": "https://github.com/MorpheApp/smali/commit/5ce1ed6e0b87ba083a4af4f38ff4382122f1711d"
   },
   "PotHelper": {
     "type": "release",

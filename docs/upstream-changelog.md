@@ -269,3 +269,7 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 - **MicroG-RE**: New Release [8.0.1](https://github.com/MorpheApp/MicroG-RE/releases/tag/8.0.1) (was `8.0.0`)
 - **ARSCLib**: New Commit [2a571ea](https://github.com/MorpheApp/ARSCLib/commit/2a571eae2cdae117b99dd960618760fe4711f693) - fix: Keep the actor of an overlayable merged with one that has none
 - **smali**: New Commit [f02c0a5](https://github.com/MorpheApp/smali/commit/f02c0a5300515b037c82b5b291fcb5beb46bb51f) - perf: Find members that are defined twice without building their descriptors
+
+### Upstream Sync Check — 2026-12-28 21:45:43 UTC
+- **morphe-website**: New Commit [9f0037c](https://github.com/MorpheApp/morphe-website/commit/9f0037c8d62f8cbd9589593029389ad062204a02) - chore: Merge branch `dev` to `main` (#277)
+- **smali**: New Commit [5ce1ed6](https://github.com/MorpheApp/smali/commit/5ce1ed6e0b87ba083a4af4f38ff4382122f1711d) - chore: Merge google/smali main
