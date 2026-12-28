@@ -264,3 +264,8 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 - **morphe-manager**: New Release [v2.13.0](https://github.com/MorpheApp/morphe-manager/releases/tag/v2.13.0) (was `v2.12.0`)
 - **morphe-patcher**: New Release [v2.9.2](https://github.com/MorpheApp/morphe-patcher/releases/tag/v2.9.2) (was `v2.9.1`)
 - **morphe-patches-template**: New Commit [e36d198](https://github.com/MorpheApp/morphe-patches-template/commit/e36d198ed05e0307cee977fceae6975912406b44) - chore: Update Patcher dependency
+
+### Upstream Sync Check — 2026-12-28 03:42:26 UTC
+- **MicroG-RE**: New Release [8.0.1](https://github.com/MorpheApp/MicroG-RE/releases/tag/8.0.1) (was `8.0.0`)
+- **ARSCLib**: New Commit [2a571ea](https://github.com/MorpheApp/ARSCLib/commit/2a571eae2cdae117b99dd960618760fe4711f693) - fix: Keep the actor of an overlayable merged with one that has none
+- **smali**: New Commit [f02c0a5](https://github.com/MorpheApp/smali/commit/f02c0a5300515b037c82b5b291fcb5beb46bb51f) - perf: Find members that are defined twice without building their descriptors
