@@ -273,3 +273,8 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 ### Upstream Sync Check — 2026-12-28 21:45:43 UTC
 - **morphe-website**: New Commit [9f0037c](https://github.com/MorpheApp/morphe-website/commit/9f0037c8d62f8cbd9589593029389ad062204a02) - chore: Merge branch `dev` to `main` (#277)
 - **smali**: New Commit [5ce1ed6](https://github.com/MorpheApp/smali/commit/5ce1ed6e0b87ba083a4af4f38ff4382122f1711d) - chore: Merge google/smali main
+
+### Upstream Sync Check — 2026-12-30 18:49:16 UTC
+- **morphe-website**: New Commit [33307fb](https://github.com/MorpheApp/morphe-website/commit/33307fbd2d7bd84a8eee239c5b42946d81c31253) - chore: Merge branch `dev` to `main` (#284)
+- **morphe-patches-template**: New Commit [f11df4f](https://github.com/MorpheApp/morphe-patches-template/commit/f11df4fe8cb0eec710619ac9e0af8f7d2507a7ef) - chore: Merge branch `dev` to `main` (#111)
+- **MicroG-RE**: New Release [8.0.2](https://github.com/MorpheApp/morphe-microg/releases/tag/8.0.2) (was `8.0.1`)

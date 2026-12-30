@@ -43,10 +43,10 @@
   },
   "morphe-website": {
     "type": "commit",
-    "sha": "9f0037c",
-    "message": "chore: Merge branch `dev` to `main` (#277)",
-    "date": "2026-12-28T09:57:36Z",
-    "html_url": "https://github.com/MorpheApp/morphe-website/commit/9f0037c8d62f8cbd9589593029389ad062204a02"
+    "sha": "33307fb",
+    "message": "chore: Merge branch `dev` to `main` (#284)",
+    "date": "2026-12-30T18:23:16Z",
+    "html_url": "https://github.com/MorpheApp/morphe-website/commit/33307fbd2d7bd84a8eee239c5b42946d81c31253"
   },
   "morphe-patches-gradle-plugin": {
     "type": "commit",
@@ -57,10 +57,10 @@
   },
   "morphe-patches-template": {
     "type": "commit",
-    "sha": "e36d198",
-    "message": "chore: Update Patcher dependency",
-    "date": "2026-12-27T12:37:23Z",
-    "html_url": "https://github.com/MorpheApp/morphe-patches-template/commit/e36d198ed05e0307cee977fceae6975912406b44"
+    "sha": "f11df4f",
+    "message": "chore: Merge branch `dev` to `main` (#111)",
+    "date": "2026-12-30T15:09:51Z",
+    "html_url": "https://github.com/MorpheApp/morphe-patches-template/commit/f11df4fe8cb0eec710619ac9e0af8f7d2507a7ef"
   },
   "changelog": {
     "type": "commit",
@@ -71,10 +71,10 @@
   },
   "MicroG-RE": {
     "type": "release",
-    "tag": "8.0.1",
-    "published_at": "2026-12-27T18:17:02Z",
-    "name": "8.0.1",
-    "html_url": "https://github.com/MorpheApp/morphe-microg/releases/tag/8.0.1"
+    "tag": "8.0.2",
+    "published_at": "2026-12-30T08:25:23Z",
+    "name": "8.0.2",
+    "html_url": "https://github.com/MorpheApp/morphe-microg/releases/tag/8.0.2"
   },
   "ARSCLib": {
     "type": "commit",
