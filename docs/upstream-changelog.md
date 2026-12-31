@@ -278,3 +278,6 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 - **morphe-website**: New Commit [33307fb](https://github.com/MorpheApp/morphe-website/commit/33307fbd2d7bd84a8eee239c5b42946d81c31253) - chore: Merge branch `dev` to `main` (#284)
 - **morphe-patches-template**: New Commit [f11df4f](https://github.com/MorpheApp/morphe-patches-template/commit/f11df4fe8cb0eec710619ac9e0af8f7d2507a7ef) - chore: Merge branch `dev` to `main` (#111)
 - **MicroG-RE**: New Release [8.0.2](https://github.com/MorpheApp/morphe-microg/releases/tag/8.0.2) (was `8.0.1`)
+
+### Upstream Sync Check — 2026-12-31 04:05:45 UTC
+- **morphe-website**: New Commit [800479b](https://github.com/MorpheApp/morphe-website/commit/800479b0d4c18f831aa62287e2c8ecc500b482c8) - chore: Update `Polish` language
