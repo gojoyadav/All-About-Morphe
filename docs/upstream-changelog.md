@@ -281,3 +281,7 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 
 ### Upstream Sync Check — 2026-12-31 04:05:45 UTC
 - **morphe-website**: New Commit [800479b](https://github.com/MorpheApp/morphe-website/commit/800479b0d4c18f831aa62287e2c8ecc500b482c8) - chore: Update `Polish` language
+
+### Upstream Sync Check — 2026-12-31 19:11:05 UTC
+- **ARSCLib**: New Commit [cee82d6](https://github.com/MorpheApp/ARSCLib/commit/cee82d6692c7f21450c825f1a94818fe6d1d9a0a) - perf: Encode a block and compress encoded XML files ahead of writing them
+- **smali**: New Commit [3f70846](https://github.com/MorpheApp/smali/commit/3f70846653d62e7f08ba6803395e36911bb75169) - perf: Insert several instructions into a method at once
