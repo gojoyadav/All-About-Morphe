@@ -285,3 +285,6 @@ Automated tracker monitoring all 21 MorpheApp upstream repositories.
 ### Upstream Sync Check — 2026-12-31 19:11:05 UTC
 - **ARSCLib**: New Commit [cee82d6](https://github.com/MorpheApp/ARSCLib/commit/cee82d6692c7f21450c825f1a94818fe6d1d9a0a) - perf: Encode a block and compress encoded XML files ahead of writing them
 - **smali**: New Commit [3f70846](https://github.com/MorpheApp/smali/commit/3f70846653d62e7f08ba6803395e36911bb75169) - perf: Insert several instructions into a method at once
+
+### Upstream Sync Check — 2027-01-01 19:10:49 UTC
+- **morphe-website**: New Commit [55c3276](https://github.com/MorpheApp/morphe-website/commit/55c3276a8446910af7a23f1dc2145a8de11b529a) - chore: Merge branch `dev` to `main` (#286)

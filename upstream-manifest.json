@@ -43,10 +43,10 @@
   },
   "morphe-website": {
     "type": "commit",
-    "sha": "800479b",
-    "message": "chore: Update `Polish` language",
-    "date": "2026-12-31T02:00:57Z",
-    "html_url": "https://github.com/MorpheApp/morphe-website/commit/800479b0d4c18f831aa62287e2c8ecc500b482c8"
+    "sha": "55c3276",
+    "message": "chore: Merge branch `dev` to `main` (#286)",
+    "date": "2027-01-01T15:57:55Z",
+    "html_url": "https://github.com/MorpheApp/morphe-website/commit/55c3276a8446910af7a23f1dc2145a8de11b529a"
   },
   "morphe-patches-gradle-plugin": {
     "type": "commit",
